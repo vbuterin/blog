@@ -284,13 +284,13 @@ This strikes me as very confused about what actually happened in the Lord of the
 * After learning of the Ring’s potential (and the Ring itself becoming more “active”), Frodo only had six months to get corrupted by it before it was destroyed in Mount Doom.
 * _Even still_, ultimately, Frodo failed to avoid being corrupted. The Ring was only destroyed because Gollum arrived and the remaining situation unfolded in a chaotic way that just happened to lead to the right outcome.
 
-Thus, Frodo’s tale is _very_ far justifying taking the ring yourself and using it to defeat armies of people trying to produce rival rings.
+Thus, Frodo’s tale is _very_ far from justifying taking the ring yourself and using it to defeat armies of people trying to produce rival rings.
 
 **The commonality that I see in all three cases is a small-coalition mentality**: a credulous background attitude toward paths that lead through the ingroup being the heroes that carry the torch of [heroic responsibility](https://www.lesswrong.com/w/heroic-responsibility). Deontology can’t say that racing forward with AI and gambling with the lives of all humanity is bad because, well, then the builders can’t be heroes. Frontier labs having good reputations must be good for a pause because, well, they have to be heroes. And of course Frodo is a good metaphor for an alignment-pilled AI company because, well, he’s a hero.
 
 This is the dark side of an unconstrained ethic of heroism: it can make the inflation of one’s own (and one’s ingroup’s) ego feel like an altruistic act of taking on a burden. (I am sure that I personally have acted counterproductively on many occasions because I had not properly imbibed this lesson)
 
-There is no malice. There is no imperial will to dominate for the sake of dominating. There is a sincere heartfelt desire to carry the burdensome torch of heroism for the benefit of the world. The problem is again: it’s a small coalition, and other groups will feel perfectly entitled to make their own coalitions, and so on the whole, this is all not robust to a worldview where the _real_ battle is not good versus evil but, as 脑总described in his podcast, “two equally great ideals, both with loyal believers, betting everything, and then colliding”.
+There is no malice. There is no imperial will to dominate for the sake of dominating. There is a sincere heartfelt desire to carry the burdensome torch of heroism for the benefit of the world. The problem is again: it’s a small coalition, and other groups will feel perfectly entitled to make their own coalitions, and so on the whole, this is all not robust to a worldview where the _real_ battle is not good versus evil but, as 脑总 described in his podcast, “two equally great ideals, both with loyal believers, betting everything, and then colliding”.
 
 ## How do I feel about the open-weights labs?
 

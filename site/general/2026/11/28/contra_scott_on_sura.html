@@ -3,6 +3,20 @@
 <!DOCTYPE html>
 <html>
 <meta charset="UTF-8">
+<style>
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1c1c1c;
+        color: white;
+    }
+    .markdown-body table tr {
+        background-color: #1c1c1c;
+    }
+    .markdown-body table tr:nth-child(2n) {
+        background-color: black;
+    }
+}
+</style>
 
 
 
@@ -12,10 +26,11 @@
 
 <link rel="stylesheet" type="text/css" href="../../../../css/main.css">
 
+<script type="text/x-mathjax-config">
 <script>
 MathJax = {
   tex: {
-    inlineMath: [['\\(', '\\)']]
+    inlineMath: [['$', '$'], ['\(', '\)']]
   },
   svg: {
     fontCache: 'global',
@@ -66,16 +81,10 @@ MathJax = {
   // Check for color scheme on init
   const checkColorScheme = () => {
     const colorScheme = localStorage.getItem('colorScheme');
-    if (colorScheme === null || colorScheme === undefined) {
-      // No saved preference — use OS preference
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        toggle.checked = true;
-        toggleDarkMode();
-        localStorage.setItem('colorScheme', 'dark');
-      } else {
-        localStorage.setItem('colorScheme', 'light');
-      }
-    } else if (colorScheme === 'dark') {
+    // Default to light for first view
+    if (colorScheme === null || colorScheme === undefined) localStorage.setItem('colorScheme', 'light');
+    // If previously saved to dark, toggle switch and update colors
+    if (colorScheme === 'dark') {
       toggle.checked = true;
       toggleDarkMode();
     }
@@ -791,9 +800,9 @@ corrupted. The Ring was only destroyed because Gollum arrived and the
 remaining situation unfolded in a chaotic way that just happened to lead
 to the right outcome.</li>
 </ul>
-<p>Thus, Frodo's tale is <em>very</em> far justifying taking the ring
-yourself and using it to defeat armies of people trying to produce rival
-rings.</p>
+<p>Thus, Frodo's tale is <em>very</em> far from justifying taking the
+ring yourself and using it to defeat armies of people trying to produce
+rival rings.</p>
 <p><strong>The commonality that I see in all three cases is a
 small-coalition mentality</strong>: a credulous background attitude
 toward paths that lead through the ingroup being the heroes that carry
@@ -816,7 +825,7 @@ burdensome torch of heroism for the benefit of the world. The problem is
 again: it's a small coalition, and other groups will feel perfectly
 entitled to make their own coalitions, and so on the whole, this is all
 not robust to a worldview where the <em>real</em> battle is not good
-versus evil but, as 脑总described in his podcast, "two equally great
+versus evil but, as 脑总 described in his podcast, "two equally great
 ideals, both with loyal believers, betting everything, and then
 colliding".</p>
 <h2 id="how-do-i-feel-about-the-open-weights-labs">How do I feel about
