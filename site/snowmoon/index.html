@@ -1007,6 +1007,25 @@ body > .dark-toggle { position: fixed; top: 20px; right: 20px; z-index: 1000; }
 
 @media (min-width: 700px) { .document-page { padding-left: calc(var(--squeeze-half) + 25px); padding-right: calc(var(--squeeze-half) + 25px); } }
     
+        .epub-download {
+            display: inline-block;
+            padding: 10px 14px;
+            border: 1px solid currentColor;
+            border-radius: 6px;
+            color: #384cba;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .epub-download:hover, .epub-download:focus-visible {
+            text-decoration: underline;
+        }
+
+        html.dark .epub-download {
+            color: #b9c4ff;
+        }
+
         /* index-specific: chapter links — single-file table of contents */
         .chapter-grid {
             margin-top: 26px;
@@ -1089,6 +1108,7 @@ body > .dark-toggle { position: fixed; top: 20px; right: 20px; z-index: 1000; }
         <button class="dark-toggle" onclick="toggleDarkMode()">☀️</button>
     <div class="document-page">
 <h1 style="color:#058">Snowmoon</h1>
+                    <a class="epub-download" href="./Snowmoon.epub" download>Download EPUB</a>
                     <nav class="chapter-grid">
 <a href="./html/chapter-1.html" target="_blank">Chapter 1</a>
 <a href="./html/chapter-2.html" target="_blank">Chapter 2</a>
